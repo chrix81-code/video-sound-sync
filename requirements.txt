@@ -1,0 +1,33 @@
+# Video Processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Data Processing
+pandas>=2.0.0
+tqdm>=4.65.0
+
+# Audio Processing and RAG
+laion-clap>=1.1.0
+faiss-cpu>=1.7.4
+mutagen>=1.47.0
+
+# API and Network
+requests>=2.31.0
+certifi>=2023.7.22
+
+# Deep Learning (for CLAP)
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Utilities
+huggingface-hub>=0.16.0
+Pillow>=10.0.0
+
+# MIDI Processing (optional, for MIDI export feature)
+mido>=1.3.0
+
+# Optional: For GPU acceleration on NVIDIA systems
+# Uncomment if you have CUDA installed:
+# torch>=2.0.0+cu118
+# torchaudio>=2.0.0+cu118
+# faiss-gpu>=1.7.4
